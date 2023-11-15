@@ -55,6 +55,45 @@ This wiki document provides an overview of the database design for the NepaApp p
 - **RoleId:** Reference to the user role.
 - **CreatedAt:** Date and time when the mapping was created.
 
+### 7. Meter Table
+
+- **MeterId (Primary Key):** Unique identifier for each meter.
+- **MeterNumber (Unique):** Unique identifier for each meter.
+- **DateCreated:** Date and time when the meter was created.
+- **Status (Default: 'Inactive'):** Status of the meter.
+- **UserId (Foreign Key):** Reference to the user.
+- **MeterAddressId (Foreign Key):** Reference to the meter address.
+- **CreatedAt:** Date and time when the meter was created.
+- **ModifiedAt:** Date and time when the meter was last modified.
+
+### 8. Meter Address Table
+
+- **MeterAddressId (Primary Key):** Unique identifier for each meter address.
+- **Street:** Street address of the meter.
+- **City:** City of the meter.
+- **State:** State of the meter.
+- **ZipCode:** Zip code of the meter.
+- **Country:** Country of the meter.
+- **CreatedAt:** Date and time when the meter address was created.
+- **ModifiedAt:** Date and time when the meter address was last modified.
+
+### 9. Default Meter Unit Price Table
+
+- **DefaultMeterUnitPriceId (Primary Key):** Unique identifier for each default meter unit price.
+- **PricePerUnit:** Default price for one unit of electricity.
+- **CreatedAt:** Date and time when the default meter unit price was created.
+- **ModifiedAt:** Date and time when the default meter unit price was last modified.
+
+### 10. Meter Unit Price Table
+
+- **MeterUnitPriceId (Primary Key):** Unique identifier for each meter unit price.
+- **MeterId (Foreign Key, Unique):** Reference to the meter, ensuring one-to-one relationship.
+- **DefaultPrice:** Flag indicating whether the price is the default or custom.
+- **PricePerUnit:** Price for one unit of electricity.
+- **EffectiveDate:** Date when the price becomes effective.
+- **CreatedAt:** Date and time when the meter unit price was created.
+- **ModifiedAt:** Date and time when the meter unit price was last modified.
+
 ## Relationships
 
 - The `User` table is related to the `UserAddress` table by the `UserId` foreign key.
