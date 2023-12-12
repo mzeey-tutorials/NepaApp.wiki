@@ -1,0 +1,108 @@
+.*Getting Started*
+[%collapsible]
+====
+* link:installation-guide.adoc[Installation Guide (unlinked)]
+* link:configuration-steps.adoc[Configuration Steps (unlinked)]
+* link:dependencies.adoc[Dependencies (unlinked)]
+====
+
+.*Database*
+[%collapsible]
+====
+* link:database-schema-design.adoc[Database Schema Design (unlinked)]
+* link:credit-orders-schema-design.adoc[Credit Orders Schema Design (unlinked)]
+* link:transactions-schema-design.adoc[Transactions Schema Design (unlinked)]
+* link:account-recovery-schema-design.adoc[Account Recovery Schema Design (unlinked)]
+====
+
+.*Clientside Folder Structures*
+[%collapsible]
+====
+* link:wwwroot-directory.adoc[wwwroot Directory (unlinked)]
+** link:images.adoc[Images (unlinked)]
+** link:javascript-directory.adoc[JavaScript (unlinked)]
+*** link:js-src-directory.adoc[Source (`js/src`) (unlinked)]
+*** link:js-build-directory.adoc[Build (`js/build`) (unlinked)]
+** link:scss-directory.adoc[SCSS (unlinked)]
+** link:css-directory.adoc[CSS (unlinked)]
+====
+
+.*Server-side Folder Structure*
+[%collapsible]
+====
+** link:controllers-directory.adoc[Controllers (unlinked)]
+** link:utilities-directory.adoc[Utilities (unlinked)]
+** link:views-directory.adoc[Views (unlinked)]
+** link:components-directory.adoc[Components (unlinked)]
+====
+
+.*Controllers*
+[%collapsible]
+====
+* link:list-of-controllers.adoc[List of Controllers (unlinked)]
+* link:endpoint-documentation.adoc[Endpoint Documentation (unlinked)]
+** link:endpoint-1.adoc[Endpoint 1 (unlinked)]
+** link:endpoint-2.adoc[Endpoint 2 (unlinked)]
+====
+
+.*Utilities*
+[%collapsible]
+====
+* link:utilities-overview.adoc[Overview (unlinked)]
+* link:utilities-use-cases.adoc[Use Cases and Examples (unlinked)]
+====
+
+.*Views and Components*
+[%collapsible]
+====
+* link:views-explanation.adoc[Explanation of Views (unlinked)]
+* link:components-explanation.adoc[Explanation of Components (unlinked)]
+* link:views-and-components-usage.adoc[How to Use and Customize (unlinked)]
+====
+
+.*CSS and Styling*
+[%collapsible]
+====
+* link:styling-guidelines.adoc[Styling Guidelines(unlinked)]
+* link:customization-options.adoc[Customization Options (unlinked)]
+* link:theming.adoc[Theming (unlinked)]
+====
+
+.*JavaScript*
+[%collapsible]
+====
+* link:javascript-overview.adoc[Overview of JavaScript Architecture (unlinked)]
+* link:javascript-modules.adoc[Explanation of Modules (`js/src` and `js/build`) (unlinked)]
+* link:event-handling.adoc[Event Handling and DOM Manipulation (unlinked)]
+====
+
+.*Testing*
+[%collapsible]
+====
+* link:testing-setup.adoc[Testing Environment Setup (unlinked)]
+* link:unit-tests.adoc[Unit Tests (unlinked)]
+* link:integration-tests.adoc[Integration Tests (unlinked)]
+* link:end-to-end-tests.adoc[End-to-End Tests (unlinked)]
+====
+
+.*Documentation Structure*
+[%collapsible]
+====
+* link:navigating-doc.adoc[How to Navigate the Documentation (unlinked)]
+* link:using-side-menu.adoc[Using the Side Menu (unlinked)]
+* link:searching-doc.adoc[Searching for Information (unlinked)]
+====
+
+.*Contribution Guidelines*
+[%collapsible]
+====
+* link:contribute-doc.adoc[How to Contribute to Documentation (unlinked)]
+* link:style-guide.adoc[Style Guide for Documentation (unlinked)]
+====
+
+.*Changelog*
+[%collapsible]
+====
+* link:version-history.adoc[Version History (unlinked)]
+* link:whats-new.adoc[What's New in Each Release (unlinked)]
+====
